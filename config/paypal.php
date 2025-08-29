@@ -1,0 +1,23 @@
+<?php
+
+return [
+    'mode' => env('PAYPAL_MODE', 'sandbox'), // Can only be 'sandbox' Or 'live'
+    
+    'sandbox' => [
+        'client_id' => env('PAYPAL_CLIENT_ID', ''),
+        'client_secret' => env('PAYPAL_SECRET', ''),
+        'app_id' => '',
+    ],
+    
+    'live' => [
+        'client_id' => env('PAYPAL_CLIENT_ID', ''),
+        'client_secret' => env('PAYPAL_SECRET', ''),
+        'app_id' => '',
+    ],
+    
+    'payment_action' => env('PAYPAL_PAYMENT_ACTION', 'Sale'), // Can only be 'Sale', 'Authorization' or 'Order'
+    'currency' => env('PAYPAL_CURRENCY', 'MXN'),
+    'notify_url' => env('PAYPAL_NOTIFY_URL', ''), // Change this accordingly for your application.
+    'locale' => env('PAYPAL_LOCALE', 'es_MX'), // force gateway language  i.e. it_IT, es_ES, en_US ... (for express checkout only)
+    'validate_ssl' => env('PAYPAL_VALIDATE_SSL', true), // Validate SSL when creating api client.
+];
